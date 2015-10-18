@@ -8,7 +8,8 @@ To see information on StarD please check out https://github.com/Jeryia/StarD/wik
 * [[Installation]]
 * [[Administration]]
 * [[How to Play]]
-
+* [[Map Creation]]
+* [[FAQ]]
 
 -----
 The makers of stard and the Ares plugin are completely unrelated to the owners of StarMade. This is not an official product of StarMade. 
