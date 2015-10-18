@@ -11,6 +11,6 @@ To see information on StarD please check out https://github.com/Jeryia/StarD/wik
 
 
 -----
-The makers of stard are completely unrelated to the owners of StarMade. This is not an official product of StarMade. 
+The makers of stard and the Ares plugin are completely unrelated to the owners of StarMade. This is not an official product of StarMade. 
 
 StarMade™ is a registered trademark of Schine GmbH
