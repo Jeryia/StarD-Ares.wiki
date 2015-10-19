@@ -46,6 +46,8 @@ Currently the Ares plugin will destroy all entities on the server that are not a
 
 8. It is recommended that you set the following config options in the starmade server config, located in /var/starmade/StarMade/server.cfg
     ```
+    USE_STARMADE_AUTHENTICATION = true
+    REQUIRE_STARMADE_AUTHENTICATION = true
     ENEMY_SPAWNING = false //Enables enemy spawing
     DEFAULT_BLUEPRINT_ENEMY_USE = false //Default option for blueprints not in catalog yet
     DEFAULT_BLUEPRINT_FACTION_BUY = false //Default option for blueprints not in catalog yet
