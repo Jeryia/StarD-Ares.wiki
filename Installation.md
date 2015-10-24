@@ -74,6 +74,10 @@ AI_DESTRUCTION_LOOT_STACK_MULTIPLIER = 0.0 //multiply amount of items spawned af
 
 9. Set some admins in your admins.txt (/var/starmade/StarMade/admins.txt). Without admins set, everyone is an admin which is dangerous.
 
+
+
 10. start stard. With regular StarD version: `sudo service stard start`
 
 11. Try logging in to the server. You should see a message about not enough players to start a game. If your seeing that message, Ares is installed and running.
+
+12. Set the Thain ships to be accessible to anyone, if you want to offer those to all players.
