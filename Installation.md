@@ -80,4 +80,4 @@ AI_DESTRUCTION_LOOT_STACK_MULTIPLIER = 0.0 //multiply amount of items spawned af
 
 11. Try logging in to the server. You should see a message about not enough players to start a game. If your seeing that message, Ares is installed and running.
 
-12. Set the Thain ships to be accessible to anyone, if you want to offer those to all players.
+12. Set the Thain ships to be accessible to anyone in the Catalog, if you want to offer those to all players.
