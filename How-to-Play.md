@@ -19,6 +19,7 @@ The game relies primarily on credits to buy ships. So the server allows the purc
 c : credits given to a given player
 v : Total value of all stations owned by player's faction (generally Bases are worth 1, and control points are worth .5)
 p : Total number of players in the player's faction
-c = (v * m)/p
+a : number of players in the game
+c = (v * m)/p * a
 ```
 
