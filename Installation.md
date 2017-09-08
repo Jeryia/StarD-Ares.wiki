@@ -39,7 +39,7 @@ Currently the Ares plugin will destroy all entities on the server that are not a
 
 6. copy the contents of blueprints into your starmade server's blueprints folder. The default with stard is to have that located in /var/starmade/StarMade/blueprints/
 
-8. It is recommended that you set the following config options in the starmade server config, located in /var/starmade/StarMade/server.cfg
+7. It is recommended that you set the following config options in the starmade server config, located in /var/starmade/StarMade/server.cfg
     ```
     USE_STARMADE_AUTHENTICATION = true
     REQUIRE_STARMADE_AUTHENTICATION = true
@@ -67,12 +67,12 @@ AI_DESTRUCTION_LOOT_STACK_MULTIPLIER = 0.0 //multiply amount of items spawned af
     BUY_BLUEPRINTS_WITH_CREDITS = true //buy blueprints directly with credits
     ```
 
-9. Set some admins in your admins.txt (/var/starmade/StarMade/admins.txt). Without admins set, everyone is an admin which is dangerous.
+8. Set some admins in your admins.txt (/var/starmade/StarMade/admins.txt). Without admins set, everyone is an admin which is dangerous.
 
 
 
-10. start stard. With regular StarD version: `sudo service stard start`
+9. start stard. With regular StarD version: `sudo service stard start`
 
-11. Try logging in to the server. You should see a message about not enough players to start a game. If your seeing that message, Ares is installed and running.
+10. Try logging in to the server. You should see a message about not enough players to start a game. If your seeing that message, Ares is installed and running.
 
-12. Set the Thain ships to be accessible to anyone in the Catalog, if you want to offer those to all players.
+11. Set the Thain ships to be accessible to anyone in the Catalog, if you want to offer those to all players.
