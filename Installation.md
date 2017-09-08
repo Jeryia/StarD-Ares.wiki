@@ -39,11 +39,6 @@ Currently the Ares plugin will destroy all entities on the server that are not a
 
 6. copy the contents of blueprints into your starmade server's blueprints folder. The default with stard is to have that located in /var/starmade/StarMade/blueprints/
 
-7. Add Ares to the list of plugins in /var/starmade/stard/stard.cfg. Should look something like:
-    ```
-    plugins=Base,FreeStuff,Ares
-    ```
-
 8. It is recommended that you set the following config options in the starmade server config, located in /var/starmade/StarMade/server.cfg
     ```
     USE_STARMADE_AUTHENTICATION = true
